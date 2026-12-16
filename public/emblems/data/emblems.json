@@ -1,0 +1,238 @@
+{
+  "source": "Game Icons (game-icons.net)",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "attribution": "동물 아이콘은 CC BY 3.0 라이선스로 제공됩니다. 출처: https://game-icons.net",
+  "authors": {
+    "lorc": "https://game-icons.net/1x1/lorc/",
+    "delapouite": "https://game-icons.net/1x1/delapouite/"
+  },
+  "total": 32,
+  "valid": 32,
+  "emblems": [
+    {
+      "id": 0,
+      "code": "wolf-head",
+      "author": "lorc",
+      "name": "늑대 머리",
+      "path": "lorc/wolf-head.svg"
+    },
+    {
+      "id": 1,
+      "code": "lion",
+      "author": "lorc",
+      "name": "사자",
+      "path": "lorc/lion.svg"
+    },
+    {
+      "id": 2,
+      "code": "fox-head",
+      "author": "lorc",
+      "name": "여우 머리",
+      "path": "lorc/fox-head.svg"
+    },
+    {
+      "id": 3,
+      "code": "owl",
+      "author": "lorc",
+      "name": "부엉이",
+      "path": "lorc/owl.svg"
+    },
+    {
+      "id": 4,
+      "code": "raven",
+      "author": "lorc",
+      "name": "까마귀",
+      "path": "lorc/raven.svg"
+    },
+    {
+      "id": 5,
+      "code": "swan",
+      "author": "lorc",
+      "name": "백조",
+      "path": "lorc/swan.svg"
+    },
+    {
+      "id": 6,
+      "code": "parrot-head",
+      "author": "lorc",
+      "name": "앵무새 머리",
+      "path": "lorc/parrot-head.svg"
+    },
+    {
+      "id": 7,
+      "code": "shark-jaws",
+      "author": "lorc",
+      "name": "상어 턱",
+      "path": "lorc/shark-jaws.svg"
+    },
+    {
+      "id": 8,
+      "code": "octopus",
+      "author": "lorc",
+      "name": "문어",
+      "path": "lorc/octopus.svg"
+    },
+    {
+      "id": 9,
+      "code": "turtle",
+      "author": "lorc",
+      "name": "거북이",
+      "path": "lorc/turtle.svg"
+    },
+    {
+      "id": 10,
+      "code": "jellyfish",
+      "author": "lorc",
+      "name": "해파리",
+      "path": "lorc/jellyfish.svg"
+    },
+    {
+      "id": 11,
+      "code": "stag-head",
+      "author": "lorc",
+      "name": "수사슴 머리",
+      "path": "lorc/stag-head.svg"
+    },
+    {
+      "id": 12,
+      "code": "cat",
+      "author": "lorc",
+      "name": "고양이",
+      "path": "lorc/cat.svg"
+    },
+    {
+      "id": 13,
+      "code": "horse-head",
+      "author": "lorc",
+      "name": "말 머리",
+      "path": "lorc/horse-head.svg"
+    },
+    {
+      "id": 14,
+      "code": "tiger-head",
+      "author": "delapouite",
+      "name": "호랑이 머리",
+      "path": "delapouite/tiger-head.svg"
+    },
+    {
+      "id": 15,
+      "code": "lynx-head",
+      "author": "delapouite",
+      "name": "스라소니 머리",
+      "path": "delapouite/lynx-head.svg"
+    },
+    {
+      "id": 16,
+      "code": "bear-head",
+      "author": "delapouite",
+      "name": "곰 머리",
+      "path": "delapouite/bear-head.svg"
+    },
+    {
+      "id": 17,
+      "code": "gorilla",
+      "author": "delapouite",
+      "name": "고릴라",
+      "path": "delapouite/gorilla.svg"
+    },
+    {
+      "id": 18,
+      "code": "panda",
+      "author": "delapouite",
+      "name": "판다",
+      "path": "delapouite/panda.svg"
+    },
+    {
+      "id": 19,
+      "code": "eagle-head",
+      "author": "delapouite",
+      "name": "독수리 머리",
+      "path": "delapouite/eagle-head.svg"
+    },
+    {
+      "id": 20,
+      "code": "falcon-moon",
+      "author": "delapouite",
+      "name": "매",
+      "path": "delapouite/falcon-moon.svg"
+    },
+    {
+      "id": 21,
+      "code": "penguin",
+      "author": "delapouite",
+      "name": "펭귄",
+      "path": "delapouite/penguin.svg"
+    },
+    {
+      "id": 22,
+      "code": "toucan",
+      "author": "delapouite",
+      "name": "투칸",
+      "path": "delapouite/toucan.svg"
+    },
+    {
+      "id": 23,
+      "code": "sperm-whale",
+      "author": "delapouite",
+      "name": "향유고래",
+      "path": "delapouite/sperm-whale.svg"
+    },
+    {
+      "id": 24,
+      "code": "dolphin",
+      "author": "delapouite",
+      "name": "돌고래",
+      "path": "delapouite/dolphin.svg"
+    },
+    {
+      "id": 25,
+      "code": "manta-ray",
+      "author": "delapouite",
+      "name": "가오리",
+      "path": "delapouite/manta-ray.svg"
+    },
+    {
+      "id": 26,
+      "code": "seahorse",
+      "author": "delapouite",
+      "name": "해마",
+      "path": "delapouite/seahorse.svg"
+    },
+    {
+      "id": 27,
+      "code": "rabbit",
+      "author": "delapouite",
+      "name": "토끼",
+      "path": "delapouite/rabbit.svg"
+    },
+    {
+      "id": 28,
+      "code": "elephant-head",
+      "author": "delapouite",
+      "name": "코끼리 머리",
+      "path": "delapouite/elephant-head.svg"
+    },
+    {
+      "id": 29,
+      "code": "charging-bull",
+      "author": "delapouite",
+      "name": "황소",
+      "path": "delapouite/charging-bull.svg"
+    },
+    {
+      "id": 30,
+      "code": "koala",
+      "author": "delapouite",
+      "name": "코알라",
+      "path": "delapouite/koala.svg"
+    },
+    {
+      "id": 31,
+      "code": "labrador-head",
+      "author": "delapouite",
+      "name": "래브라도 머리",
+      "path": "delapouite/labrador-head.svg"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+rules_version = '2';
+service cloud.firestore {
+  function isAnonymous() {
+    return request.auth != null && request.auth.token.firebase.sign_in_provider == "anonymous";
+  }
+  function isValidUUID(str) {
+    return str.matches('^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$');
+  }
+  function isValidUserCreate(data) {
+    return data.keys().hasOnly(['publicId', 'createdAt'])
+      && data.keys().hasAll(['publicId', 'createdAt'])
+      && data.publicId is string
+      && data.createdAt == request.time
+      && isValidUUID(data.publicId);
+  }
+  match /databases/{database}/documents {
+    match /users/{uid} {
+      allow get: if isAnonymous() && request.auth.uid == uid;
+      allow list: if false;
+      allow create: if isAnonymous() && request.auth.uid == uid
+        && isValidUserCreate(request.resource.data)
+        && !exists(/databases/$(database)/documents/playerIds/$(request.resource.data.publicId))
+        && getAfter(/databases/$(database)/documents/playerIds/$(request.resource.data.publicId)).data.uid == request.auth.uid;
+      allow update, delete: if false;
+    }
+    match /playerIds/{publicId} {
+      allow read, update, delete: if false;
+      allow create: if isAnonymous()
+        && request.resource.data.keys().hasOnly(['uid'])
+        && request.resource.data.keys().hasAll(['uid'])
+        && request.resource.data.uid is string
+        && request.resource.data.uid == request.auth.uid
+        && !exists(/databases/$(database)/documents/users/$(request.auth.uid))
+        && getAfter(/databases/$(database)/documents/users/$(request.auth.uid)).data.publicId == publicId;
+    }
+    match /regions/{regionCode} {
+      allow read, write: if false;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

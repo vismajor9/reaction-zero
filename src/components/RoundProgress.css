@@ -1,0 +1,59 @@
+.round-progress {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--spacing-unit) * 1);
+  font-size: 14px;
+  color: var(--color-text);
+}
+.round-summary {
+  display: flex;
+  gap: calc(var(--spacing-unit) * 1);
+  margin-bottom: calc(var(--spacing-unit) * 0.5);
+}
+.round-label {
+  font-weight: 600;
+}
+.false-count {
+  color: var(--color-muted);
+}
+.round-cards {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: calc(var(--spacing-unit) * 0.5);
+}
+.round-card {
+  min-width: 0;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  padding: calc(var(--spacing-unit) * 0.5);
+}
+.progress-track {
+  width: 100%;
+  height: 4px;
+  margin: 0 auto;
+  border-radius: 2px;
+  background: #3333;
+}
+.progress-fill {
+  width: 0;
+  height: 100%;
+  background: var(--color-primary);
+}
+.round-number {
+  font-size: 0.75rem;
+}
+.round-value {
+  font-size: 0.875rem;
+}
+@media (max-width: 480px) {
+  .round-value {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .round-value .unit {
+    font-size: 0.6em;
+    margin-top: 2px;
+  }
+}
